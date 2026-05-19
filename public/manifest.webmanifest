@@ -1,0 +1,28 @@
+{
+  "name": "Final Boss — Gaming Clip Arena",
+  "short_name": "Final Boss",
+  "description": "Upload gaming clips, battle head-to-head, earn awards, and monetize your gaming content.",
+  "start_url": "/arena",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/a22d54e4-cb76-4701-af6b-e07dd543eba1.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/a22d54e4-cb76-4701-af6b-e07dd543eba1.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "categories": ["games", "entertainment", "social"],
+  "lang": "en",
+  "dir": "ltr"
+}

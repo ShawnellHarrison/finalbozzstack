@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://final-boss.games/sitemap.xml
+
+# Disallow admin/private routes
+Disallow: /settings
+Disallow: /subscribe

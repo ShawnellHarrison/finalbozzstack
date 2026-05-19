@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-font-smoothing: antialiased;
+}
+
+html {
+  background: #050505;
+  color-scheme: dark;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  background: #050505;
+  color: #f0f0f0;
+  overflow-x: hidden;
+}
+
+/* Scrollbar hidden */
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+/* Safe area bottom */
+.pb-safe { padding-bottom: max(env(safe-area-inset-bottom), 12px); }
+
+/* Gaming glow text */
+.text-glow-red  { text-shadow: 0 0 20px rgba(255,60,0,0.7),  0 0 60px rgba(255,60,0,0.3); }
+.text-glow-gold { text-shadow: 0 0 20px rgba(255,215,0,0.7), 0 0 60px rgba(255,215,0,0.3); }
+.text-glow-fire { text-shadow: 0 0 20px rgba(255,174,0,0.7), 0 0 60px rgba(255,60,0,0.3); }
+
+/* HUD scanline overlay */
+.hud-scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0,0,0,0.05) 2px,
+    rgba(0,0,0,0.05) 4px
+  );
+  pointer-events: none;
+}
+
+/* RGB border animation */
+.rgb-border {
+  animation: rgb 4s linear infinite;
+}
+
+/* Selection */
+::selection {
+  background: rgba(255,60,0,0.35);
+  color: #fff;
+}
+
+/* Focus */
+:focus-visible {
+  outline: 2px solid rgba(255,60,0,0.7);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Video */
+video { touch-action: manipulation; }
+
+/* Custom scrollbar for desktop */
+@media (min-width: 640px) {
+  ::-webkit-scrollbar { width: 4px; }
+  ::-webkit-scrollbar-track { background: #0d0d0d; }
+  ::-webkit-scrollbar-thumb { background: #1e1e1e; border-radius: 2px; }
+  ::-webkit-scrollbar-thumb:hover { background: #ff3c00; }
+}
+
+/* Pulse animations */
+@keyframes pulseRed {
+  0%,100% { box-shadow: 0 0 20px rgba(255,60,0,0.4); }
+  50%      { box-shadow: 0 0 50px rgba(255,60,0,0.9), 0 0 80px rgba(255,60,0,0.3); }
+}
+
+@keyframes pulseGold {
+  0%,100% { box-shadow: 0 0 15px rgba(255,215,0,0.4); }
+  50%      { box-shadow: 0 0 40px rgba(255,215,0,0.8), 0 0 60px rgba(255,215,0,0.3); }
+}
